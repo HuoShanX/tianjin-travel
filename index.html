@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="天津两日半旅行攻略：本地早点、津菜餐厅、五大道、意式风情区、海河夜景与天津之眼。">
+<title>天津慢游指南 · 12.18—12.20</title>
+<style>
+:root{
+  --ink:#26343b;--muted:#718087;--paper:#f7f5f0;--card:#fffefa;
+  --teal:#315f61;--teal2:#e8f0ed;--gold:#bd9460;--line:#e9e5dc;
+  --shadow:0 12px 34px rgba(40,55,52,.08);--radius:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+.hero{min-height:440px;padding:64px 24px 58px;color:white;position:relative;overflow:hidden;background:linear-gradient(115deg,rgba(20,45,47,.88),rgba(30,65,65,.62)),url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1800&q=85') center 48%/cover}
+.hero:after{content:"";position:absolute;inset:auto -8% -120px 48%;height:260px;border:1px solid rgba(255,255,255,.2);border-radius:50%;transform:rotate(-15deg)}
+.hero-inner,.container{max-width:1080px;margin:auto;position:relative;z-index:1}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#d8c4a4;font-weight:700}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.13;letter-spacing:.03em;margin:18px 0 14px;font-weight:750}
+.hero p{max-width:650px;color:#e6eeee;font-size:16px;margin:0}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.pill{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border:1px solid rgba(255,255,255,.3);border-radius:999px;font-size:13px;background:rgba(255,255,255,.08);backdrop-filter:blur(5px)}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,254,250,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-inner{max-width:1080px;margin:auto;display:flex;gap:24px;padding:13px 20px;overflow:auto;white-space:nowrap;font-size:13px;font-weight:650}
+.nav-inner a{color:#536367}
+.container{padding:38px 22px 70px}
+.intro{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;margin-bottom:34px}
+.panel,.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.panel{padding:24px}
+.panel h2,.section-title{margin:0 0 10px;font-size:22px}
+.panel p{margin:0;color:var(--muted);font-size:14px}
+.quickfacts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.fact{padding:17px;border-radius:15px;background:var(--teal2)}
+.fact strong{display:block;color:var(--teal);font-size:22px}
+.fact span{font-size:12px;color:var(--muted)}
+section{margin-top:48px;scroll-margin-top:75px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:18px}
+.kicker{font-size:11px;letter-spacing:.18em;color:var(--gold);font-weight:800}
+.section-title{font-size:28px;margin:3px 0 0}
+.section-sub{font-size:13px;color:var(--muted);margin:0}
+.day{display:grid;grid-template-columns:150px 1fr;gap:22px;margin:18px 0}
+.day-label{padding-top:7px}
+.day-label .date{font-size:25px;font-weight:800;color:var(--teal)}
+.day-label .weekday{font-size:13px;color:var(--muted)}
+.timeline{border-left:2px solid #d9e4df;padding-left:24px}
+.event{position:relative;padding:0 0 24px}
+.event:before{content:"";position:absolute;left:-31px;top:8px;width:12px;height:12px;background:var(--gold);border:3px solid var(--paper);border-radius:50%}
+.time{font-size:12px;font-weight:800;letter-spacing:.05em;color:var(--teal)}
+.event h3{font-size:17px;margin:3px 0 5px}
+.event p{font-size:14px;color:var(--muted);margin:0}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}
+.tag{font-size:11px;background:#f0eee7;color:#6d746e;padding:3px 9px;border-radius:999px}
+.food-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.food{overflow:hidden}
+.food-top{padding:22px 22px 8px;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.food h3{font-size:19px;margin:0 0 4px}
+.food .type{font-size:12px;color:var(--gold);font-weight:800;letter-spacing:.08em}
+.food-body{padding:0 22px 22px}
+.food-body p{font-size:14px;color:var(--muted);margin:7px 0}
+.food-body ul{margin:8px 0;padding-left:19px;font-size:13px;color:#59676a}
+.price{white-space:nowrap;background:var(--teal2);color:var(--teal);font-size:12px;padding:5px 10px;border-radius:999px;font-weight:700}
+.note{background:#f3eee4;border-left:3px solid var(--gold);padding:13px 16px;border-radius:0 12px 12px 0;font-size:13px;color:#71634e;margin-top:14px}
+.map-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.map-card{padding:20px}
+.map-card h3{margin:0 0 8px;font-size:17px}
+.map-card p{margin:0 0 12px;color:var(--muted);font-size:13px}
+.map-link{display:inline-flex;font-size:13px;font-weight:700;border-bottom:1px solid #a6bcb4;padding-bottom:2px}
+.budget{width:100%;border-collapse:collapse;font-size:14px}
+.budget th,.budget td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left}
+.budget th{color:var(--muted);font-size:12px;font-weight:700}
+.budget td:last-child,.budget th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.budget tr:last-child td{font-weight:800;color:var(--teal);border-bottom:0}
+.tips{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.tip{padding:18px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.tip strong{display:block;margin-bottom:5px;font-size:14px}
+.tip p{margin:0;font-size:13px;color:var(--muted)}
+.footer{margin-top:50px;padding:28px;text-align:center;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+.small{font-size:12px;color:var(--muted)}
+@media(max-width:700px){
+ .hero{min-height:400px;padding:52px 22px}
+ .intro{grid-template-columns:1fr}
+ .food-grid,.map-grid,.tips{grid-template-columns:1fr}
+ .day{grid-template-columns:1fr;gap:7px}
+ .day-label{display:flex;align-items:baseline;gap:10px}
+ .timeline{margin-left:4px}
+ .section-head{display:block}
+ .section-sub{margin-top:6px}
+ .budget{font-size:12px}
+ .budget th,.budget td{padding:10px 7px}
+}
+@media print{
+ nav{display:none}.hero{min-height:300px}.panel,.card{box-shadow:none;break-inside:avoid}
+ body{background:white}.container{padding-top:20px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">A WINTER CITY BREAK · TIANJIN</div>
+  <h1>天津慢游指南</h1>
+  <p>用两天时间，逛洋楼、吃早点、看海河。把天津的城市风景与地道味道，安排得轻松又尽兴。</p>
+  <div class="hero-meta">
+   <span class="pill">📅 12月18日—20日</span>
+   <span class="pill">👥 3人同行</span>
+   <span class="pill">🚄 济南出发 · 高铁往返</span>
+   <span class="pill">📷 美食 × 拍照 × 城市漫步</span>
+  </div>
+ </div>
+</header>
+<nav><div class="nav-inner">
+ <a href="#overview">行程概览</a><a href="#itinerary">每日路线</a><a href="#food">餐厅推荐</a><a href="#map">路线地图</a><a href="#budget">旅行预算</a><a href="#tips">出行提醒</a>
+</div></nav>
+<main class="container">
+ <div class="intro" id="overview">
+  <div class="panel">
+   <div class="kicker">TRIP OVERVIEW</div>
+   <h2>这趟旅行怎么安排？</h2>
+   <p>第一天以五大道、意式风情区和海河夜景为主；第二天从西北角早点开始，接着逛古文化街、拍天津之眼，下午返程。路线尽量顺路，减少来回折返，也给拍照和休息留出时间。</p>
+  </div>
+  <div class="quickfacts">
+   <div class="fact"><strong>2晚</strong><span>酒店住宿 · 18日、19日</span></div>
+   <div class="fact"><strong>2天</strong><span>主要游玩 · 19日、20日</span></div>
+   <div class="fact"><strong>¥520–687</strong><span>参考人均预算，不含高铁</span></div>
+   <div class="fact"><strong>14:30</strong><span>建议20日抵达车站</span></div>
+  </div>
+ </div>
+
+ <section id="itinerary">
+  <div class="section-head"><div><div class="kicker">DAY BY DAY</div><h2 class="section-title">每日行程</h2></div><p class="section-sub">节奏舒适，景点与餐饮尽量顺路安排</p></div>
+  <div class="day">
+   <div class="day-label"><div class="date">12.18</div><div class="weekday">周五 · 出发日</div></div>
+   <div class="timeline">
+    <div class="event"><div class="time">19:30 左右</div><h3>抵达济南西站，准备乘车</h3><p>建议提前进站，车次以12306实际开行为准。优先选择抵达天津后交通仍方便的班次。</p></div>
+    <div class="event"><div class="time">晚上</div><h3>抵达天津 · 酒店入住</h3><p>优先住天津站、津湾广场或和平路一带。三人订房时务必确认可入住人数与床型。</p><div class="tags"><span class="tag">建议住两晚</span><span class="tag">抵达后不再安排景点</span></div></div>
+   </div>
+  </div>
+  <div class="day">
+   <div class="day-label"><div class="date">12.19</div><div class="weekday">周六 · 洋楼与海河</div></div>
+   <div class="timeline">
+    <div class="event"><div class="time">09:00–11:30</div><h3>五大道 · 民园广场</h3><p>从民园广场开始，慢慢逛重庆道、睦南道、大理道。看历史建筑、拍街景，步行体验比赶景点更好。</p><div class="tags"><span class="tag">建筑摄影</span><span class="tag">街拍</span><span class="tag">免费漫步</span></div></div>
+    <div class="event"><div class="time">11:30–13:00</div><h3>午餐：桂园餐厅</h3><p>推荐尝试八珍豆腐、黑蒜子牛肉粒等天津风味菜。三人可点2–3道菜分享，饭点尽量提前到。</p></div>
+    <div class="event"><div class="time">13:00–15:30</div><h3>西开教堂 · 瓷房子 · 滨江道（择二）</h3><p>西开教堂适合拍建筑外观；瓷房子适合拍照，是否入内参观可按兴趣和时间决定；滨江道适合逛街休息。</p></div>
+    <div class="event"><div class="time">15:30–17:30</div><h3>意式风情区</h3><p>逛马可波罗广场和欧式建筑街道，找咖啡馆坐一会儿。这里适合拍氛围感照片和三人合照。</p><div class="tags"><span class="tag">咖啡休息</span><span class="tag">欧式街景</span></div></div>
+    <div class="event"><div class="time">18:00–19:30</div><h3>晚餐：青年餐厅（津湾店）</h3><p>饭后直接去津湾广场、解放桥一带散步，避免晚间再跨区移动。</p></div>
+    <div class="event"><div class="time">19:30–20:30</div><h3>津湾广场 · 解放桥 · 世纪钟</h3><p>海河夜景是当天收尾重点。桥梁、河面与城市灯光都很适合拍照，冬季河边风大，注意保暖。</p></div>
+   </div>
+  </div>
+  <div class="day">
+   <div class="day-label"><div class="date">12.20</div><div class="weekday">周日 · 早点与返程</div></div>
+   <div class="timeline">
+    <div class="event"><div class="time">07:45–09:00</div><h3>西北角早点街</h3><p>体验天津早餐：锅巴菜、煎饼果子、卷圈、面茶、炸糕。三个人建议分着买、分着尝，避免吃太饱。</p><div class="tags"><span class="tag">本地早餐体验</span><span class="tag">人均约15–30元</span></div></div>
+    <div class="event"><div class="time">09:30–11:30</div><h3>古文化街</h3><p>逛牌楼、天后宫周边和传统手工艺店。可以看看泥人张、杨柳青年画，选购麻花等伴手礼。</p></div>
+    <div class="event"><div class="time">11:30–12:45</div><h3>午餐：耳朵眼会馆（鼓楼店）或周边简餐</h3><p>想吃一顿正式津菜可考虑会馆；想省预算、留胃口，也可以在鼓楼周边吃小吃简餐。</p></div>
+    <div class="event"><div class="time">13:00–14:00</div><h3>金刚桥 · 天津之眼</h3><p>推荐在金刚桥附近拍摩天轮全景，再到海河岸边拍人物照。若计划乘坐摩天轮，需提前核实开放和排队情况。</p></div>
+    <div class="event"><div class="time">14:00–14:30</div><h3>取行李，前往车站</h3><p>建议尽量14:30前到达车站。若返程车次在15:00左右，不再增加其他景点。</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="food">
+  <div class="section-head"><div><div class="kicker">LOCAL FOOD PICKS</div><h2 class="section-title">值得安排的早餐、午餐与晚餐</h2></div><p class="section-sub">以天津特色和路线便利为优先</p></div>
+  <div class="food-grid">
+   <article class="card food">
+    <div class="food-top"><div><div class="type">BREAKFAST · 12.20</div><h3>西北角早点街</h3></div><span class="price">¥15–30/人</span></div>
+    <div class="food-body"><p>天津早点体验首选。建议早到，现场看哪家档口人气好、出餐新鲜。</p><ul><li>锅巴菜：天津早餐代表</li><li>煎饼果子：尽量选现摊现做</li><li>卷圈、面茶、炸糕：适合三人分食</li></ul><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=天津西北角早点街">查看地图位置 ↗</a></div>
+   </article>
+   <article class="card food">
+    <div class="food-top"><div><div class="type">LUNCH · 12.19</div><h3>桂园餐厅</h3></div><span class="price">¥60–90/人</span></div>
+    <div class="food-body"><p>安排在五大道游览后，适合三人点菜分享。热门时段可能排队，建议11:30左右到店。</p><ul><li>八珍豆腐</li><li>黑蒜子牛肉粒</li><li>其他时令津菜，按菜单和口味加点</li></ul><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=天津桂园餐厅">查看地图位置 ↗</a></div>
+   </article>
+   <article class="card food">
+    <div class="food-top"><div><div class="type">DINNER · 12.19</div><h3>青年餐厅（津湾店）</h3></div><span class="price">¥90–130/人</span></div>
+    <div class="food-body"><p>地理位置适合接上海河夜景行程，想吃得舒服一些可以选这里。</p><ul><li>烤鸭或店内招牌菜</li><li>黑椒牛肉粒等热菜</li><li>三人建议控制在3–4道菜</li></ul><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=青年餐厅津湾广场店天津">查看地图位置 ↗</a></div>
+   </article>
+   <article class="card food">
+    <div class="food-top"><div><div class="type">LUNCH · 12.20</div><h3>耳朵眼会馆（鼓楼店）</h3></div><span class="price">¥80–120/人</span></div>
+    <div class="food-body"><p>适合想体验传统天津风味、坐下来好好吃一顿的选择。偏清真风味，订餐前确认营业和菜品。</p><ul><li>耳朵眼炸糕</li><li>水爆肚等传统风味</li><li>其他菜品按当日菜单选择</li></ul><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=耳朵眼会馆鼓楼店天津">查看地图位置 ↗</a></div>
+   </article>
+  </div>
+  <div class="note">备选餐馆：顺兴德·天津菜馆可作为传统津菜备选；狗不理贵宾楼（睦南道店）偏体验型、价格可能较高，不作为本次首选。以上为候选推荐，出发前请核实门店、营业时间、菜单和排队情况。</div>
+ </section>
+
+ <section id="map">
+  <div class="section-head"><div><div class="kicker">ROUTE & LOCATION</div><h2 class="section-title">路线与导航</h2></div><p class="section-sub">点击卡片可打开地图搜索对应地点</p></div>
+  <div class="map-grid">
+   <div class="card map-card"><h3>DAY 1 · 五大道与海河</h3><p>民园广场 → 五大道街区 → 桂园餐厅 → 西开教堂/瓷房子 → 意式风情区 → 青年餐厅 → 津湾广场、解放桥</p><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=天津民园广场&destination=天津津湾广场&waypoints=天津桂园餐厅|天津意式风情区">打开第一天路线 ↗</a></div>
+   <div class="card map-card"><h3>DAY 2 · 西北角与天津之眼</h3><p>西北角早点街 → 古文化街 → 鼓楼午餐 → 金刚桥 → 天津之眼 → 车站</p><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=天津西北角早点街&destination=天津之眼&waypoints=天津古文化街|天津鼓楼">打开第二天路线 ↗</a></div>
+   <div class="card map-card"><h3>住宿区域建议</h3><p>优先考虑天津站、津湾广场、和平路附近。兼顾晚间抵达、海河夜景和第二天出行。</p><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=天津站津湾广场附近酒店">查看周边酒店 ↗</a></div>
+   <div class="card map-card"><h3>交通建议</h3><p>五大道内部步行为主；跨区域优先地铁或打车。西北角、古文化街、天津之眼可串联游览。</p><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=天津地铁线路图">查看天津地铁 ↗</a></div>
+  </div>
+  <p class="small" style="margin-top:12px">提示：地图链接会按地点关键词搜索，导航时请核对具体门店地址，避免同名门店走错。</p>
+ </section>
+
+ <section id="budget">
+  <div class="section-head"><div><div class="kicker">TRIP BUDGET</div><h2 class="section-title">三人费用预算</h2></div><p class="section-sub">参考估算，不含济南往返高铁票</p></div>
+  <div class="panel">
+   <table class="budget">
+    <thead><tr><th>项目</th><th>三人预计花费</th></tr></thead>
+    <tbody>
+     <tr><td>酒店两晚</td><td>¥900–1,100</td></tr>
+     <tr><td>19日午餐 · 桂园</td><td>¥180–270</td></tr>
+     <tr><td>19日晚餐 · 青年餐厅</td><td>¥270–390</td></tr>
+     <tr><td>20日早餐 · 西北角</td><td>¥45–90</td></tr>
+     <tr><td>20日午餐</td><td>¥240–360</td></tr>
+     <tr><td>咖啡、小吃、伴手礼</td><td>¥100–180</td></tr>
+     <tr><td>市内交通</td><td>¥100–160</td></tr>
+     <tr><td>门票及其他</td><td>¥0–150</td></tr>
+     <tr><td>合计</td><td>¥1,835–2,700</td></tr>
+    </tbody>
+   </table>
+   <div class="note">省钱建议：20日午餐改为鼓楼周边小吃；天津之眼只外观拍照；酒店两晚尽量控制在900元左右。餐费按点菜数量浮动，三人分享更容易控制预算。</div>
+  </div>
+ </section>
+
+ <section id="tips">
+  <div class="section-head"><div><div class="kicker">GOOD TO KNOW</div><h2 class="section-title">出发前提醒</h2></div></div>
+  <div class="tips">
+   <div class="tip"><strong>❄️ 冬季保暖</strong><p>天津12月室外偏冷，海河边风大。带羽绒服、围巾、手套和舒适防滑鞋。</p></div>
+   <div class="tip"><strong>🏨 酒店订房</strong><p>三人入住要明确确认房间可住人数、床型、是否含早餐及取消政策。优先家庭房或三床房。</p></div>
+   <div class="tip"><strong>🍜 早餐早点去</strong><p>西北角早点建议8点左右到。热门档口可能排队，部分品类也可能提前售完。</p></div>
+   <div class="tip"><strong>🚄 返程留余量</strong><p>20日建议14:30前抵达车站。若车票是15:00左右，午餐和拍照都要适当提前。</p></div>
+   <div class="tip"><strong>📷 拍照路线</strong><p>五大道适合白天建筑街拍；意式风情区适合人像；解放桥、津湾广场适合夜景；金刚桥适合拍天津之眼。</p></div>
+   <div class="tip"><strong>📱 出行工具</strong><p>提前准备12306、地图导航和支付宝乘车码。高铁车次、景点开放和餐厅营业以官方实时信息为准。</p></div>
+  </div>
+ </section>
+ <footer class="footer">
+  <div>TIANJIN · WINTER CITY BREAK</div>
+  <p>祝你们在天津吃得开心、拍得漂亮、一路顺利。</p>
+  <p>本攻略为行程规划参考；酒店价格、餐厅营业、交通班次及景点开放时间请出发前再次确认。</p>
+ </footer>
+</main>
+</body>
+</html>
